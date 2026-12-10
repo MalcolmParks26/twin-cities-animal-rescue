@@ -62,3 +62,7 @@ select { display:block; width:100%; padding:.7rem; border:2px solid var(--teal);
 select:focus-visible { outline:3px solid var(--charcoal); outline-offset:3px; }
 #clear-topic { margin-bottom:1rem; }
 #form-status:not(:empty) { margin-top:1rem; padding:.75rem; border:2px solid var(--teal); border-radius:.35rem; font-weight:bold; }
+
+.field-error { font-size:.9rem; font-weight:bold; color:var(--charcoal); margin:.25rem 0 .5rem; }
+.field-error:empty { display:none; }
+[aria-invalid="true"] { border:3px solid var(--charcoal); }
